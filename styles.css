@@ -1,0 +1,157 @@
+
+body {
+    margin: 0px;
+    text-align: center;
+    background-color: #EAF6FF;
+}
+
+{
+    transition: all 0.3s ease;
+}
+img {
+    width: 100px;
+}
+
+
+.hero h1 {
+    font-size: 3rem; 
+}
+
+.hero h2 {
+    font-size: 2rem; 
+    max-width: 80%; 
+}
+
+h3:hover {
+    color: dodgerblue;
+    text-decoration: underline;
+}
+
+.hero {
+    font-family: "Srisakdi", system-ui;
+    font-weight: 600px;
+    font-style: normal;
+    background:url(images/temple2.jpg)no-repeat center;
+    background-size: cover;
+    padding:20px;
+    height: 343px;
+    color: white;
+    width: 720px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-shadow: 0px 1px 0.5px rgba(0,0,0,0.5);
+    margin-bottom: 20px;
+    background-position: top center 10px;
+    margin: 0px auto 10px auto;
+}
+.activities {
+    width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -30px;
+    background-color: #FDFDFD
+    height: 378px;
+    box-shadow: 0 0px 18px rgba(0,0,0,0.1);
+}
+
+
+.activity:hover {
+    transform: translateY(-8px) rotate(-00.5px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+}
+
+#activities-title {
+    font-size: 1.5em;
+    color: #333;
+    padding-top: 30px ;
+    ;
+}
+
+.activity-list {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 720px;
+    margin: auto auto;
+
+}
+
+
+.activity-img {
+    border: 3px solid #fff;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover; 
+}
+
+.guide{
+    background-color: lightcyan;
+    height: 400px;
+    display: flex;
+    justify-content: center;      
+    align-items: center; 
+    background: linear-gradient(135deg, #d9f2ff, #D0F0FF); 
+    padding: 40px 20px;          
+   
+}
+#guide-info {
+    font-size: 1.2em;
+    background-color: #f0f8ff;
+    width: 600px;
+    height: 300px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}   
+#avatar-info {
+    display: flex;
+    margin-top: 20px;
+    padding: 20px;
+    
+}
+
+#avatar-img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit:cover;
+    object-position: top center;
+}
+
+#avatar-name h3 {
+    color: #444; 
+}
+
+#avatar-name p {
+    font-style: italic; 
+    color: #666; 
+    max-width: 300px; 
+    margin: auto; 
+}
+
+.contact-btn {
+    background-color: lightskyblue;
+    width: 100px;
+    height: 40px;
+    border:none;
+    border-radius: 20px;
+    color:white;
+    font-size:bold;
+    cursor:pointer;
+    margin-top:10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.contact-btn:hover {
+    background-color: dodgerblue;
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2
+}
+
+    
